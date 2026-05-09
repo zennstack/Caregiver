@@ -1,0 +1,2 @@
+# This is a Flutter project, so its main dependencies are managed in `pubspec.yaml`.
+# If you have Python backend scripts or tools in this repository, you can list their requirements below:
